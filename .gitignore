@@ -1,0 +1,5 @@
+papers/
+*.pdf
+vectors.json
+__pycache__/
+.env

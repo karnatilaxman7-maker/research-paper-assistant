@@ -1,0 +1,15 @@
+PASS | What are the two stages in the EWS-AI pipeline?
+PASS | Which classifiers does outbreak_detection.pdf use?
+PASS | What is the price of rice?
+PASS | What data sources does EWS-AI use?
+PASS | What LLM does EWS-AI use as its reasoning layer?
+PASS | How many diseases does EWS-AI cover?
+PASS | What spatial index does EWS-AI use for map lookups?
+PASS | Which paper uses catch22 features?
+PASS | Which paper uses the Conv1d+SE model?
+PASS | Which of the three papers is a survey or review?
+PASS | What is the CEO's name?
+PASS | Who won the football world cup?
+PASS | How do the classifiers in outbreak_detection.pdf differ from the models in deep_learning_warning.pdf?
+PASS | Which paper uses Isolation Forest?
+Score: 14/14
